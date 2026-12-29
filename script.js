@@ -1,5 +1,5 @@
 /* ==========================================================================
-   SATYASRI REALTORS — Interactive Behavior
+   HOMESMART PROPERTY CONSULTANT — Interactive Behavior
    ========================================================================== */
 
 (function () {
@@ -220,7 +220,7 @@
 
       if (formSuccessWhatsapp) {
         const waText = encodeURIComponent(
-          'Hello SatyaSri Realtors,\nName: ' +
+          'Hello HomeSmart Property Consultant,\nName: ' +
             nameVal +
             '\nPhone: ' +
             phoneVal +
