@@ -230,7 +230,7 @@
             serviceVal +
             (messageVal ? '\nMessage: ' + messageVal : '')
         );
-        formSuccessWhatsapp.setAttribute('href', 'https://wa.me/satyasrirealtors?text=' + waText);
+        formSuccessWhatsapp.setAttribute('href', 'https://wa.me/919494904659?text=' + waText);
       }
 
       formSuccess.scrollIntoView({ behavior: 'smooth', block: 'center' });
